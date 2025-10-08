@@ -1,5 +1,6 @@
 Project Title:
 Inpatient Hospital Cost Analysis – 2012 Medicare Data
+This analysis uses the 2012 CMS inpatient charges dataset. Insights reflect hospital payment patterns and discharge trends for that year.
 
 Project Goal:
 Explore inpatient costs, Medicare payments, and discharge patterns for hospitals across the U.S. in 2012. Identify top cost DRGs, high-performing providers, and regional cost variations.
