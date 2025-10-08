@@ -1,0 +1,8 @@
+Project Title:
+Inpatient Hospital Cost Analysis – 2012 Medicare Data
+
+Project Goal:
+Explore inpatient costs, Medicare payments, and discharge patterns for hospitals across the U.S. in 2012. Identify top cost DRGs, high-performing providers, and regional cost variations.
+
+Dataset:
+Columns include provider info, DRG codes, hospital referral regions, discharges, and payment metrics.
