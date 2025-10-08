@@ -1,9 +1,23 @@
-Project Title:
+Project Title
 Inpatient Hospital Cost Analysis – 2012 Medicare Data
 This analysis uses the 2012 CMS inpatient charges dataset. Insights reflect hospital payment patterns and discharge trends for that year.
 
-Project Goal:
-Explore inpatient costs, Medicare payments, and discharge patterns for hospitals across the U.S. in 2012. Identify top cost DRGs, high-performing providers, and regional cost variations.
+Project Goal
+Explore inpatient hospital costs, Medicare payments, and discharge patterns across U.S. hospitals in 2012. Identify high-cost DRGs, high-performing providers, and regional variations in payments and discharges.
 
-Dataset:
-Columns include provider info, DRG codes, hospital referral regions, discharges, and payment metrics.
+Dataset
+Columns:
+DRG – Diagnosis-Related Group
+Provider Id
+Provider Name
+Provider Street Address
+Provider City
+Provider State
+Provider Zip Code
+Hospital Referral Region Description
+Total Discharges
+Average Covered Charges
+Average Total Payments
+Average Medicare Payments
+
+Source: CMS Hospital Data (2012)
